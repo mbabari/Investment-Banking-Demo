@@ -7,6 +7,8 @@ A Neo4j (Aura Graph Data Science) demo built to answer two investment-banking us
 
 The same connected synthetic graph powers both use cases: sponsors and funds own companies, which are legal entities incorporated across jurisdictions and carrying credit exposures.
 
+See [DEMO.md](DEMO.md) for a 45-minute run sheet for the live session.
+
 ## What's in here
 
 ```

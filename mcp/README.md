@@ -3,7 +3,7 @@
 The [official Neo4j MCP server](https://neo4j.com/docs/mcp/current/installation/)
 lets an LLM (Claude in Cursor / Claude Desktop / VS Code) query the graph in
 plain English. It inspects the schema and runs Cypher for you, so you can ask
-Vernon's questions live during the demo.
+the customer's questions live during the demo.
 
 ## Install
 
@@ -38,7 +38,7 @@ Add the same `mcpServers` block to
 `~/Library/Application Support/Claude/claude_desktop_config.json` and restart
 Claude Desktop.
 
-## Try these questions (map to Vernon's use cases)
+## Try these questions (map to the two use cases)
 
 UC1 - Ownership, Influence & Relationship Intelligence:
 
