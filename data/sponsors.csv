@@ -1,0 +1,26 @@
+id,name,type,country,aum_bn,ecosystem
+SP001,"Rodriguez, Figueroa and Sanchez Capital",PE Firm,ZA,59.5,0
+SP002,Doyle Ltd Capital,Sovereign Wealth Fund,KY,11.6,0
+SP003,"Mcclain, Miller and Henderson Capital",PE Firm,DE,59.4,0
+SP004,Davis and Sons Capital,Infrastructure Fund,GB,47.4,0
+SP005,"Guzman, Hoffman and Baldwin Capital",PE Firm,ZA,7.9,0
+SP006,"Gardner, Robinson and Lawrence Capital",Sovereign Wealth Fund,NG,48.4,1
+SP007,Blake and Sons Capital,Infrastructure Fund,KY,57.4,1
+SP008,"Henderson, Ramirez and Lewis Capital",Infrastructure Fund,AE,18.0,1
+SP009,Garcia-James Capital,Infrastructure Fund,LU,64.8,1
+SP010,Abbott-Munoz Capital,PE Firm,US,56.0,1
+SP011,Blair PLC Capital,Family Office,LU,12.9,2
+SP012,Dudley Group Capital,Family Office,GB,7.9,2
+SP013,Arnold Ltd Capital,PE Firm,MU,67.9,2
+SP014,"Mcclure, Ward and Lee Capital",Infrastructure Fund,LU,64.7,2
+SP015,Williams and Sons Capital,Strategic Investor,NG,10.4,2
+SP016,Galloway-Wyatt Capital,Strategic Investor,GB,44.4,3
+SP017,James Group Capital,Infrastructure Fund,MU,46.4,3
+SP018,"Flowers, Martin and Kelly Capital",PE Firm,ZA,53.1,3
+SP019,"Adams, Zuniga and Wong Capital",Family Office,GB,68.5,3
+SP020,"Reid, Ferguson and Sanchez Capital",PE Firm,AE,22.6,3
+SP021,Gray-Mayo Capital,Family Office,US,29.9,4
+SP022,"Watts, Robinson and Nguyen Capital",Sovereign Wealth Fund,DE,21.7,4
+SP023,Perez Inc Capital,PE Firm,KE,51.0,4
+SP024,Morales-Jones Capital,Infrastructure Fund,HK,20.0,4
+SP025,"Walter, Edwards and Rios Capital",Strategic Investor,AE,22.0,4

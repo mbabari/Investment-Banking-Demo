@@ -1,0 +1,111 @@
+{
+  "_comment": "Reference configuration for the Bloom / Browser visual story. Use bloom/README.md to apply it. Styling values are suggestions; search phrases contain ready-to-run Cypher.",
+  "perspectives": [
+    {
+      "name": "UC1 - Ownership & Influence",
+      "description": "Sponsors, funds, vehicles, companies and people. Tells the ownership, co-investment and influence story.",
+      "categories": [
+        {"label": "Sponsor",     "color": "#E8743B", "size": 60, "caption": "name", "captionSecondary": "type"},
+        {"label": "Fund",        "color": "#19A979", "size": 45, "caption": "name", "captionSecondary": "strategy"},
+        {"label": "Vehicle",     "color": "#945ECF", "size": 45, "caption": "name", "captionSecondary": "jurisdiction"},
+        {"label": "Company",     "color": "#1F77B4", "size": 50, "caption": "name", "captionSecondary": "sector"},
+        {"label": "Person",      "color": "#BF399E", "size": 35, "caption": "name", "captionSecondary": "role"}
+      ],
+      "relationships": [
+        {"type": "MANAGES",         "caption": ""},
+        {"type": "OWNS_PCT",        "caption": "pct"},
+        {"type": "HOLDS_PCT",       "caption": "pct"},
+        {"type": "PARTICIPATES_IN", "caption": ""},
+        {"type": "CO_INVESTS_WITH", "caption": "deals"},
+        {"type": "INFLUENCES",      "caption": "influence_type"},
+        {"type": "DIRECTOR_OF",     "caption": ""},
+        {"type": "SIMILAR_TO",      "caption": "score", "style": "dashed"}
+      ],
+      "ruleBasedStyling": [
+        {"label": "Sponsor", "property": "influenceScore", "rule": "size scales with influenceScore"},
+        {"label": "Sponsor", "property": "communityId",    "rule": "color by communityId to show ecosystems"}
+      ]
+    },
+    {
+      "name": "UC2 - Cross-Border Enterprise & Exposure",
+      "description": "Legal entities across jurisdictions, enterprises, segments and exposure. Tells the cross-border coverage and risk story.",
+      "categories": [
+        {"label": "Enterprise",  "color": "#E8743B", "size": 60, "caption": "name"},
+        {"label": "LegalEntity", "color": "#1F77B4", "size": 45, "caption": "id", "captionSecondary": "entity_type"},
+        {"label": "Country",     "color": "#19A979", "size": 50, "caption": "name", "captionSecondary": "region"},
+        {"label": "Segment",     "color": "#945ECF", "size": 45, "caption": "name", "captionSecondary": "segment_type"},
+        {"label": "Facility",    "color": "#D62728", "size": 35, "caption": "type", "captionSecondary": "amount_m"}
+      ],
+      "relationships": [
+        {"type": "PART_OF",         "caption": ""},
+        {"type": "INCORPORATED_IN", "caption": ""},
+        {"type": "PARENT_OF",       "caption": ""},
+        {"type": "CLASSIFIED_AS",   "caption": ""},
+        {"type": "HAS_EXPOSURE",    "caption": ""},
+        {"type": "GUARANTEES",      "caption": "amount_m"}
+      ],
+      "ruleBasedStyling": [
+        {"label": "LegalEntity", "property": "riskScore",         "rule": "size scales with riskScore"},
+        {"label": "LegalEntity", "property": "exposureCommunity", "rule": "color by exposureCommunity to show emergent groupings"}
+      ]
+    }
+  ],
+  "searchPhrases": [
+    {
+      "perspective": "UC1 - Ownership & Influence",
+      "name": "Show ownership of a company",
+      "cypher": "MATCH path = (owner)-[:OWNS_PCT|HOLDS_PCT]->(c:Company {id: $companyId}) RETURN path",
+      "params": {"companyId": "CO001"}
+    },
+    {
+      "perspective": "UC1 - Ownership & Influence",
+      "name": "Sponsor neighbourhood (2 hops)",
+      "cypher": "MATCH p=(s:Sponsor {id:$sponsorId})-[:MANAGES|PARTICIPATES_IN|CO_INVESTS_WITH|INFLUENCES*1..2]-(x) RETURN p LIMIT 200",
+      "params": {"sponsorId": "SP001"}
+    },
+    {
+      "perspective": "UC1 - Ownership & Influence",
+      "name": "Sponsors sharing a portfolio company",
+      "cypher": "MATCH (s1:Sponsor)-[:MANAGES]->(:Fund)-[:OWNS_PCT]->(c:Company)<-[:OWNS_PCT]-(:Fund)<-[:MANAGES]-(s2:Sponsor) WHERE s1.id<s2.id RETURN s1,c,s2 LIMIT 100"
+    },
+    {
+      "perspective": "UC1 - Ownership & Influence",
+      "name": "Inferred (missing) sponsor relationships",
+      "cypher": "MATCH (a:Sponsor)-[r:SIMILAR_TO]->(b:Sponsor) RETURN a,r,b ORDER BY r.score DESC LIMIT 25"
+    },
+    {
+      "perspective": "UC1 - Ownership & Influence",
+      "name": "Co-investment vehicles and their sponsors",
+      "cypher": "MATCH (s:Sponsor)-[:PARTICIPATES_IN]->(v:Vehicle)-[:HOLDS_PCT]->(c:Company) RETURN s,v,c LIMIT 150"
+    },
+    {
+      "perspective": "UC2 - Cross-Border Enterprise & Exposure",
+      "name": "Enterprise across jurisdictions",
+      "cypher": "MATCH p=(e:Enterprise {id:$enterpriseId})<-[:PART_OF]-(l:LegalEntity)-[:INCORPORATED_IN]->(:Country) RETURN p",
+      "params": {"enterpriseId": "EN001"}
+    },
+    {
+      "perspective": "UC2 - Cross-Border Enterprise & Exposure",
+      "name": "Guarantee exposure cascade",
+      "cypher": "MATCH p=(l:LegalEntity {id:$leId})-[:GUARANTEES*1..3]->(:LegalEntity) RETURN p LIMIT 100",
+      "params": {"leId": "LE0001"}
+    },
+    {
+      "perspective": "UC2 - Cross-Border Enterprise & Exposure",
+      "name": "Hidden exposure pathway between two entities",
+      "cypher": "MATCH (a:LegalEntity {id:$a}),(b:LegalEntity {id:$b}) MATCH p=shortestPath((a)-[:GUARANTEES*..6]->(b)) RETURN p",
+      "params": {"a": "LE0001", "b": "LE0050"}
+    },
+    {
+      "perspective": "UC2 - Cross-Border Enterprise & Exposure",
+      "name": "Highest systemic-risk entities",
+      "cypher": "MATCH (l:LegalEntity) WHERE l.riskScore IS NOT NULL RETURN l ORDER BY l.riskScore DESC LIMIT 20"
+    },
+    {
+      "perspective": "UC2 - Cross-Border Enterprise & Exposure",
+      "name": "Multiple segment views of one enterprise",
+      "cypher": "MATCH (e:Enterprise {id:$enterpriseId})<-[:PART_OF]-(l:LegalEntity)-[:CLASSIFIED_AS]->(s:Segment) RETURN e,l,s",
+      "params": {"enterpriseId": "EN001"}
+    }
+  ]
+}

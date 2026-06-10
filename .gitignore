@@ -1,0 +1,26 @@
+# Secrets / credentials
+.env
+.env.local
+.env.*.local
+.cursor/mcp.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Node / Next.js
+node_modules/
+web/.next/
+web/out/
+web/.vercel/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS / editor
+.DS_Store
+*.swp
+.idea/

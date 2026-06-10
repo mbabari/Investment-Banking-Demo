@@ -1,0 +1,13 @@
+id,name,segment_type
+SG001,Sub-Saharan Africa,Region
+SG002,Europe,Region
+SG003,Americas,Region
+SG004,Asia Pacific,Region
+SG005,Middle East,Region
+SG006,Leveraged Finance,BusinessUnit
+SG007,Corporate Banking,BusinessUnit
+SG008,Global Markets,BusinessUnit
+SG009,Infrastructure Finance,BusinessUnit
+SG010,Strategic Coverage,ClientGrouping
+SG011,Financial Sponsors,ClientGrouping
+SG012,Diversified Conglomerates,ClientGrouping

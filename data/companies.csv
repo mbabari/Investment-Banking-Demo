@@ -1,0 +1,121 @@
+id,name,sector,country
+CO001,"Ashley, Nielsen and Sellers",Energy,KE
+CO002,"Nguyen, Smith and Hickman",Telecommunications,DE
+CO003,Allen-Allen,Energy,AE
+CO004,"Arroyo, Miller and Tucker",Telecommunications,KE
+CO005,Spence PLC,Technology,KE
+CO006,Anderson Group,Technology,ZA
+CO007,"Martin, Rose and Obrien",Infrastructure,GB
+CO008,Hickman Ltd,Technology,DE
+CO009,"Harris, Collins and Carney",Industrials,KE
+CO010,"Brooks, Lam and Hayes",Consumer & Retail,MU
+CO011,Walker LLC,Agriculture,KY
+CO012,Chapman and Sons,Healthcare,HK
+CO013,"Robinson, Jones and Welch",Consumer & Retail,KY
+CO014,Jones Inc,Financial Services,AE
+CO015,Jones-Young,Agriculture,DE
+CO016,"Washington, Ryan and Cummings",Real Estate,LU
+CO017,"Johnston, Sanchez and Kennedy",Energy,MU
+CO018,Lee-Davis,Real Estate,ZA
+CO019,Gomez-Jenkins,Technology,KE
+CO020,"Brown, Valdez and Lucas",Energy,GB
+CO021,Powell LLC,Telecommunications,NG
+CO022,Wright and Sons,Consumer & Retail,NG
+CO023,"West, Henderson and Ramirez",Healthcare,US
+CO024,Baxter Inc,Telecommunications,GB
+CO025,Morton-Chase,Consumer & Retail,MU
+CO026,Williams PLC,Real Estate,US
+CO027,Novak and Sons,Transport & Logistics,NG
+CO028,Russell Group,Technology,LU
+CO029,Hancock Inc,Industrials,DE
+CO030,Gray Group,Agriculture,ZA
+CO031,House-Glover,Consumer & Retail,NG
+CO032,Henderson-Bernard,Energy,DE
+CO033,"Stanley, Tucker and Lee",Consumer & Retail,US
+CO034,Novak PLC,Energy,GB
+CO035,"Daniels, Adkins and Brown",Industrials,HK
+CO036,"Woods, Calhoun and Schmidt",Consumer & Retail,US
+CO037,Yu Inc,Technology,LU
+CO038,Jones Inc,Transport & Logistics,KY
+CO039,"Hensley, Powell and David",Telecommunications,MU
+CO040,"Sanchez, Wheeler and Harvey",Agriculture,DE
+CO041,Sandoval-Cunningham,Industrials,LU
+CO042,Donovan-Harris,Consumer & Retail,SG
+CO043,"Edwards, Baker and Anderson",Energy,ZA
+CO044,"Evans, Stewart and Walton",Infrastructure,DE
+CO045,Smith PLC,Mining & Metals,LU
+CO046,"Ferrell, Jones and Lewis",Healthcare,ZA
+CO047,Anderson-Bailey,Agriculture,US
+CO048,Suarez LLC,Financial Services,LU
+CO049,Moore-Bass,Real Estate,HK
+CO050,"Turner, Riggs and Roman",Transport & Logistics,NG
+CO051,"Smith, Montoya and Evans",Industrials,AE
+CO052,"Garcia, Humphrey and Baker",Energy,ZA
+CO053,Newton and Sons,Transport & Logistics,GB
+CO054,Campbell-Clark,Industrials,US
+CO055,Harris-Walters,Healthcare,ZA
+CO056,Wagner-King,Industrials,KE
+CO057,Davis Group,Infrastructure,US
+CO058,Williams-Cook,Mining & Metals,US
+CO059,Walsh LLC,Healthcare,LU
+CO060,Figueroa PLC,Healthcare,ZA
+CO061,"Patterson, Smith and Jones",Agriculture,KY
+CO062,"Mckee, Gardner and Davenport",Agriculture,KY
+CO063,"Tran, Jordan and Williams",Healthcare,GB
+CO064,Nolan-Flynn,Infrastructure,NG
+CO065,Nolan and Sons,Transport & Logistics,KE
+CO066,"Wright, Garcia and Deleon",Telecommunications,US
+CO067,Dickson-Brady,Financial Services,US
+CO068,Hancock and Sons,Mining & Metals,AE
+CO069,Johnson-Doyle,Transport & Logistics,US
+CO070,Patton-Jenkins,Infrastructure,MU
+CO071,"Shields, Cochran and Adams",Transport & Logistics,DE
+CO072,"Rodriguez, Brennan and Garrison",Consumer & Retail,KY
+CO073,Gonzalez Group,Transport & Logistics,US
+CO074,Torres-Pope,Infrastructure,GB
+CO075,Walker Ltd,Real Estate,ZA
+CO076,Ross LLC,Telecommunications,KY
+CO077,Rasmussen LLC,Healthcare,SG
+CO078,May-Ross,Telecommunications,LU
+CO079,"Rivera, Johnson and Wiley",Mining & Metals,KY
+CO080,White-Estes,Telecommunications,DE
+CO081,Johnson-Carlson,Healthcare,AE
+CO082,Chandler-Edwards,Energy,LU
+CO083,"Joyce, Wilson and Lam",Healthcare,LU
+CO084,Scott Ltd,Industrials,DE
+CO085,Smith-Frost,Agriculture,AE
+CO086,"Mcdaniel, Bentley and Mclaughlin",Healthcare,NG
+CO087,Diaz Inc,Energy,ZA
+CO088,"Mccall, Hanson and Alvarado",Financial Services,LU
+CO089,Cortez LLC,Consumer & Retail,KE
+CO090,"Parker, Ortiz and Powell",Energy,ZA
+CO091,Spencer-Lee,Infrastructure,KE
+CO092,"Bentley, Byrd and Orr",Transport & Logistics,MU
+CO093,"Carroll, Sullivan and Bass",Infrastructure,MU
+CO094,Mitchell-Jordan,Industrials,KE
+CO095,"Lawson, Morris and Ramos",Infrastructure,GB
+CO096,"Lewis, Kennedy and Santana",Telecommunications,KE
+CO097,"Jackson, Miller and Robertson",Mining & Metals,LU
+CO098,"Harvey, Davis and Crane",Infrastructure,HK
+CO099,Chambers and Sons,Industrials,ZA
+CO100,Hernandez Inc,Agriculture,NG
+CO101,Riggs PLC,Transport & Logistics,HK
+CO102,Gibson Ltd,Agriculture,HK
+CO103,"Lee, Horton and Snyder",Healthcare,KY
+CO104,Hernandez Ltd,Energy,AE
+CO105,Stafford Inc,Healthcare,DE
+CO106,Robinson-Brock,Healthcare,KE
+CO107,"Holmes, Williams and Wright",Energy,DE
+CO108,Bryant Group,Consumer & Retail,HK
+CO109,"Schmidt, Hansen and Stewart",Consumer & Retail,NG
+CO110,Salazar-Ball,Infrastructure,DE
+CO111,"Simmons, Meadows and Griffin",Infrastructure,MU
+CO112,Manning Group,Consumer & Retail,HK
+CO113,Green-Wright,Financial Services,NG
+CO114,"Ramirez, Strickland and Washington",Infrastructure,KY
+CO115,Hill Inc,Infrastructure,DE
+CO116,"Mitchell, Nelson and Flores",Transport & Logistics,DE
+CO117,"Miller, Hernandez and Reyes",Technology,US
+CO118,Mccarthy Inc,Consumer & Retail,KE
+CO119,Russell-Daniels,Industrials,AE
+CO120,Brown-Wall,Consumer & Retail,ZA

@@ -1,0 +1,8 @@
+neo4j>=5.20
+graphdatascience>=1.10
+python-dotenv>=1.0
+faker>=24.0
+pandas>=2.0
+matplotlib>=3.7
+jupyterlab>=4.0
+neo4j-mcp-server>=0.1

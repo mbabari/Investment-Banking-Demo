@@ -1,0 +1,201 @@
+id,type,amount_m,currency
+FAC0001,Revolving Credit Facility,23,USD
+FAC0002,Bond,132,ZAR
+FAC0003,Term Loan,692,USD
+FAC0004,Bond,162,ZAR
+FAC0005,Revolving Credit Facility,226,USD
+FAC0006,Bridge Loan,550,EUR
+FAC0007,Bridge Loan,53,USD
+FAC0008,Bridge Loan,320,ZAR
+FAC0009,Derivative/Hedging,9,USD
+FAC0010,Trade Finance,211,EUR
+FAC0011,Revolving Credit Facility,209,USD
+FAC0012,Trade Finance,33,USD
+FAC0013,Revolving Credit Facility,701,USD
+FAC0014,Term Loan,685,EUR
+FAC0015,Revolving Credit Facility,50,ZAR
+FAC0016,Term Loan,339,GBP
+FAC0017,Bridge Loan,199,EUR
+FAC0018,Derivative/Hedging,409,ZAR
+FAC0019,Revolving Credit Facility,223,USD
+FAC0020,Bond,182,USD
+FAC0021,Bridge Loan,328,USD
+FAC0022,Revolving Credit Facility,474,EUR
+FAC0023,Bridge Loan,290,GBP
+FAC0024,Term Loan,228,ZAR
+FAC0025,Derivative/Hedging,516,USD
+FAC0026,Derivative/Hedging,587,EUR
+FAC0027,Term Loan,619,GBP
+FAC0028,Bridge Loan,402,EUR
+FAC0029,Revolving Credit Facility,655,GBP
+FAC0030,Bridge Loan,498,USD
+FAC0031,Term Loan,628,ZAR
+FAC0032,Derivative/Hedging,660,EUR
+FAC0033,Derivative/Hedging,726,USD
+FAC0034,Term Loan,636,USD
+FAC0035,Revolving Credit Facility,443,EUR
+FAC0036,Term Loan,66,EUR
+FAC0037,Trade Finance,308,EUR
+FAC0038,Trade Finance,214,USD
+FAC0039,Bridge Loan,617,ZAR
+FAC0040,Bond,142,GBP
+FAC0041,Bridge Loan,45,ZAR
+FAC0042,Bond,29,EUR
+FAC0043,Bridge Loan,344,GBP
+FAC0044,Revolving Credit Facility,557,USD
+FAC0045,Bridge Loan,259,EUR
+FAC0046,Trade Finance,538,GBP
+FAC0047,Trade Finance,649,USD
+FAC0048,Trade Finance,76,EUR
+FAC0049,Bridge Loan,149,EUR
+FAC0050,Term Loan,182,EUR
+FAC0051,Derivative/Hedging,85,ZAR
+FAC0052,Trade Finance,323,EUR
+FAC0053,Revolving Credit Facility,255,ZAR
+FAC0054,Derivative/Hedging,259,GBP
+FAC0055,Derivative/Hedging,464,EUR
+FAC0056,Trade Finance,86,GBP
+FAC0057,Trade Finance,176,ZAR
+FAC0058,Trade Finance,522,ZAR
+FAC0059,Revolving Credit Facility,498,USD
+FAC0060,Trade Finance,442,USD
+FAC0061,Bond,614,EUR
+FAC0062,Bridge Loan,184,GBP
+FAC0063,Trade Finance,318,ZAR
+FAC0064,Trade Finance,580,ZAR
+FAC0065,Bond,144,ZAR
+FAC0066,Revolving Credit Facility,199,USD
+FAC0067,Derivative/Hedging,747,GBP
+FAC0068,Trade Finance,430,ZAR
+FAC0069,Bond,398,ZAR
+FAC0070,Bridge Loan,607,USD
+FAC0071,Term Loan,132,ZAR
+FAC0072,Derivative/Hedging,171,EUR
+FAC0073,Trade Finance,266,GBP
+FAC0074,Bridge Loan,505,GBP
+FAC0075,Term Loan,671,ZAR
+FAC0076,Trade Finance,257,EUR
+FAC0077,Term Loan,375,USD
+FAC0078,Bridge Loan,665,EUR
+FAC0079,Derivative/Hedging,471,EUR
+FAC0080,Revolving Credit Facility,621,EUR
+FAC0081,Term Loan,99,ZAR
+FAC0082,Bridge Loan,605,USD
+FAC0083,Revolving Credit Facility,438,EUR
+FAC0084,Trade Finance,263,GBP
+FAC0085,Derivative/Hedging,679,ZAR
+FAC0086,Bond,426,USD
+FAC0087,Bridge Loan,591,GBP
+FAC0088,Revolving Credit Facility,280,EUR
+FAC0089,Bridge Loan,412,GBP
+FAC0090,Revolving Credit Facility,508,USD
+FAC0091,Term Loan,718,ZAR
+FAC0092,Trade Finance,675,GBP
+FAC0093,Trade Finance,179,EUR
+FAC0094,Revolving Credit Facility,725,EUR
+FAC0095,Trade Finance,191,USD
+FAC0096,Derivative/Hedging,222,EUR
+FAC0097,Term Loan,192,EUR
+FAC0098,Trade Finance,456,USD
+FAC0099,Bridge Loan,175,USD
+FAC0100,Term Loan,391,USD
+FAC0101,Term Loan,355,USD
+FAC0102,Revolving Credit Facility,494,ZAR
+FAC0103,Term Loan,14,USD
+FAC0104,Term Loan,686,USD
+FAC0105,Revolving Credit Facility,539,USD
+FAC0106,Derivative/Hedging,537,GBP
+FAC0107,Trade Finance,489,GBP
+FAC0108,Trade Finance,349,GBP
+FAC0109,Bond,327,EUR
+FAC0110,Bond,686,ZAR
+FAC0111,Derivative/Hedging,63,GBP
+FAC0112,Bond,107,USD
+FAC0113,Bridge Loan,416,EUR
+FAC0114,Derivative/Hedging,130,GBP
+FAC0115,Revolving Credit Facility,382,ZAR
+FAC0116,Bridge Loan,679,ZAR
+FAC0117,Trade Finance,681,EUR
+FAC0118,Bridge Loan,334,USD
+FAC0119,Bond,51,GBP
+FAC0120,Trade Finance,244,ZAR
+FAC0121,Bridge Loan,632,USD
+FAC0122,Trade Finance,492,USD
+FAC0123,Trade Finance,305,EUR
+FAC0124,Revolving Credit Facility,537,USD
+FAC0125,Trade Finance,94,GBP
+FAC0126,Bridge Loan,566,ZAR
+FAC0127,Trade Finance,123,ZAR
+FAC0128,Derivative/Hedging,251,EUR
+FAC0129,Revolving Credit Facility,680,USD
+FAC0130,Trade Finance,737,USD
+FAC0131,Bond,397,GBP
+FAC0132,Bridge Loan,268,ZAR
+FAC0133,Bridge Loan,131,EUR
+FAC0134,Derivative/Hedging,653,ZAR
+FAC0135,Bridge Loan,345,EUR
+FAC0136,Derivative/Hedging,620,USD
+FAC0137,Bond,391,ZAR
+FAC0138,Bridge Loan,580,ZAR
+FAC0139,Revolving Credit Facility,233,GBP
+FAC0140,Bond,94,USD
+FAC0141,Bond,611,EUR
+FAC0142,Term Loan,591,GBP
+FAC0143,Bond,394,USD
+FAC0144,Term Loan,609,EUR
+FAC0145,Trade Finance,438,GBP
+FAC0146,Bond,700,EUR
+FAC0147,Bridge Loan,621,EUR
+FAC0148,Trade Finance,14,ZAR
+FAC0149,Revolving Credit Facility,308,EUR
+FAC0150,Bridge Loan,471,EUR
+FAC0151,Bond,154,USD
+FAC0152,Bond,321,USD
+FAC0153,Bridge Loan,592,ZAR
+FAC0154,Revolving Credit Facility,511,GBP
+FAC0155,Trade Finance,65,GBP
+FAC0156,Bridge Loan,220,EUR
+FAC0157,Bridge Loan,58,EUR
+FAC0158,Trade Finance,749,ZAR
+FAC0159,Bridge Loan,168,USD
+FAC0160,Trade Finance,350,ZAR
+FAC0161,Trade Finance,361,ZAR
+FAC0162,Term Loan,545,GBP
+FAC0163,Bridge Loan,204,ZAR
+FAC0164,Revolving Credit Facility,336,USD
+FAC0165,Bridge Loan,316,ZAR
+FAC0166,Revolving Credit Facility,596,EUR
+FAC0167,Bridge Loan,499,GBP
+FAC0168,Revolving Credit Facility,219,EUR
+FAC0169,Bridge Loan,205,USD
+FAC0170,Bridge Loan,594,USD
+FAC0171,Revolving Credit Facility,390,ZAR
+FAC0172,Revolving Credit Facility,62,USD
+FAC0173,Trade Finance,188,USD
+FAC0174,Derivative/Hedging,670,GBP
+FAC0175,Trade Finance,157,ZAR
+FAC0176,Term Loan,126,EUR
+FAC0177,Trade Finance,314,EUR
+FAC0178,Bridge Loan,389,USD
+FAC0179,Trade Finance,670,ZAR
+FAC0180,Bridge Loan,673,ZAR
+FAC0181,Term Loan,127,USD
+FAC0182,Term Loan,505,EUR
+FAC0183,Derivative/Hedging,591,ZAR
+FAC0184,Bridge Loan,101,EUR
+FAC0185,Trade Finance,665,ZAR
+FAC0186,Derivative/Hedging,133,USD
+FAC0187,Term Loan,735,EUR
+FAC0188,Bridge Loan,25,ZAR
+FAC0189,Derivative/Hedging,547,ZAR
+FAC0190,Derivative/Hedging,603,USD
+FAC0191,Revolving Credit Facility,679,USD
+FAC0192,Derivative/Hedging,716,EUR
+FAC0193,Derivative/Hedging,462,GBP
+FAC0194,Term Loan,136,EUR
+FAC0195,Revolving Credit Facility,94,GBP
+FAC0196,Term Loan,91,USD
+FAC0197,Bond,377,EUR
+FAC0198,Bridge Loan,5,EUR
+FAC0199,Term Loan,536,GBP
+FAC0200,Derivative/Hedging,460,EUR
