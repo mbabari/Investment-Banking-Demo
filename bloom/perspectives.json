@@ -59,6 +59,18 @@
     },
     {
       "perspective": "UC1 - Ownership & Influence",
+      "name": "All children of a company (ownership tree down)",
+      "cypher": "MATCH path = (c:Company {id: $companyId})-[:OWNS_PCT*1..]->(child:Company) RETURN path",
+      "params": {"companyId": "CO052"}
+    },
+    {
+      "perspective": "UC1 - Ownership & Influence",
+      "name": "All parents of a company (ownership chain up)",
+      "cypher": "MATCH path = (owner)-[:OWNS_PCT|HOLDS_PCT*1..]->(c:Company {id: $companyId}) RETURN path",
+      "params": {"companyId": "CO052"}
+    },
+    {
+      "perspective": "UC1 - Ownership & Influence",
       "name": "Sponsor neighbourhood (2 hops)",
       "cypher": "MATCH p=(s:Sponsor {id:$sponsorId})-[:MANAGES|PARTICIPATES_IN|CO_INVESTS_WITH|INFLUENCES*1..2]-(x) RETURN p LIMIT 200",
       "params": {"sponsorId": "SP001"}
